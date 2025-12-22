@@ -1,0 +1,4 @@
+name = "aoc_2025"
+uuid = "320c6f2c-ce49-4a0b-86dd-7b3f7a936059"
+authors = ["syrchanan <cdawg004@gmail.com>"]
+version = "0.1.0"
