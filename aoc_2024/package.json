@@ -1,0 +1,14 @@
+{
+  "name": "6a2e2c1b67cfd425",
+  "main": "6a2e2c1b67cfd425@2994.js",
+  "version": "2994.0.0",
+  "homepage": "https://observablehq.com/d/6a2e2c1b67cfd425",
+  "author": {
+    "name": "syrchanan",
+    "url": "https://observablehq.com/@syrchanan"
+  },
+  "type": "module",
+  "peerDependencies": {
+    "@observablehq/runtime": "4 - 5"
+  }
+}

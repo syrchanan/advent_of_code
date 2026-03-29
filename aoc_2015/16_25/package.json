@@ -1,0 +1,14 @@
+{
+  "name": "ad40d7a2c3402cfa",
+  "main": "ad40d7a2c3402cfa@744.js",
+  "version": "744.0.0",
+  "homepage": "https://observablehq.com/d/ad40d7a2c3402cfa",
+  "author": {
+    "name": "syrchanan",
+    "url": "https://observablehq.com/@syrchanan"
+  },
+  "type": "module",
+  "peerDependencies": {
+    "@observablehq/runtime": "4 - 5"
+  }
+}

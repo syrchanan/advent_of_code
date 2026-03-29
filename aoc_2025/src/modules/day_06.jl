@@ -1,7 +1,5 @@
 module day_06
 
-filepath = "aoc_2025/src/data/06_sample.txt"
-
 function parse_input(filepath::String)::Matrix{String}
   lines = readlines(filepath)
   raw = strip.(lines) .|> (d -> split(d, r"\s+"))

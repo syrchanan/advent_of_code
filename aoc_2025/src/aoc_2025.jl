@@ -36,20 +36,20 @@ include.(mods)
 # println("Part 1: ", day_06.part1(joinpath(@__DIR__, "data", "06.txt")))
 # println("Part 2: ", day_06.part2(joinpath(@__DIR__, "data", "06.txt")))
 
-# # Day 07 ----
+# Day 07 ----
 # println("Day 07")
 # println("Part 1: ", day_07.part1(joinpath(@__DIR__, "data", "07.txt")))
 # println("Part 2: ", day_07.part2(joinpath(@__DIR__, "data", "07.txt")))
 
 # # Day 08 ----
-# println("Day 08")
-# println("Part 1: ", day_08.part1(joinpath(@__DIR__, "data", "08.txt")))
+println("Day 08")
+println("Part 1: ", day_08.part1(joinpath(@__DIR__, "data", "08.txt")))
 # println("Part 2: ", day_08.part2(joinpath(@__DIR__, "data", "08.txt")))
 
 # # Day 09 ----
 # println("Day 09")
 # println("Part 1: ", day_09.part1(joinpath(@__DIR__, "data", "09.txt")))
-# println("Part 2: ", day_09.part2(joinpath(@__DIR__, "data", "09.txt")))
+# println("Part 2: ", day_09.part2(joinpath(@__DIR__, "data", "09.txt"))) - TODO
 
 # # Day 10 ----
 # println("Day 10")

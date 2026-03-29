@@ -1,0 +1,14 @@
+{
+  "name": "32cbdb0ae72f667e",
+  "main": "32cbdb0ae72f667e@2310.js",
+  "version": "2310.0.0",
+  "homepage": "https://observablehq.com/d/32cbdb0ae72f667e",
+  "author": {
+    "name": "syrchanan",
+    "url": "https://observablehq.com/@syrchanan"
+  },
+  "type": "module",
+  "peerDependencies": {
+    "@observablehq/runtime": "4 - 5"
+  }
+}
