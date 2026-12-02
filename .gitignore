@@ -1,1 +1,9 @@
 aoc_2025/src/data
+aoc_2026/src/data
+
+# editor / IDE state
+.Rhistory
+.Rproj.user/
+.ipynb_checkpoints/
+.vscode/
+.julia/
