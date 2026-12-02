@@ -98,3 +98,9 @@ Knew Julia was supported in Quarto, and is an up-and-coming data science languag
 -   [**Day 10**](https://adventofcode.com/2025/day/10): //
 -   [**Day 11**](https://adventofcode.com/2025/day/11): //
 -   [**Day 12**](https://adventofcode.com/2025/day/12): //
+
+### [2026 - Julia](./aoc_2026/)
+
+Second year in Julia:
+
+-   [**Day 01**](https://adventofcode.com/2026/day/1): //
