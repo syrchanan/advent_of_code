@@ -95,9 +95,6 @@ Knew Julia was supported in Quarto, and is an up-and-coming data science languag
 -   [**Day 07**](https://adventofcode.com/2025/day/7): Learned about Julia's use of unicode characters, such as `∈` for "in"
 -   [**Day 08**](https://adventofcode.com/2025/day/8): Union find data structure and algorithm implementation
 -   [**Day 09**](https://adventofcode.com/2025/day/9): Geometry puzzle; pairwise rectangle area maximization within a rectilinear polygon, with validity checks for internal vertex containment and edge overlaps, using `circshift` for wrapping edge pairs
--   [**Day 10**](https://adventofcode.com/2025/day/10): //
--   [**Day 11**](https://adventofcode.com/2025/day/11): //
--   [**Day 12**](https://adventofcode.com/2025/day/12): //
 
 ### [2026 - Julia](./aoc_2026/)
 
