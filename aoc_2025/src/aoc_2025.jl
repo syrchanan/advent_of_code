@@ -42,8 +42,8 @@ include.(mods)
 # println("Part 2: ", day_07.part2(joinpath(@__DIR__, "data", "07.txt")))
 
 # # Day 08 ----
-println("Day 08")
-println("Part 1: ", day_08.part1(joinpath(@__DIR__, "data", "08.txt")))
+# println("Day 08")
+# println("Part 1: ", day_08.part1(joinpath(@__DIR__, "data", "08.txt")))
 # println("Part 2: ", day_08.part2(joinpath(@__DIR__, "data", "08.txt")))
 
 # # Day 09 ----

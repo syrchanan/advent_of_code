@@ -1,7 +1,5 @@
 module day_10
 
-filepath = "aoc_2025/src/data/10_sample.txt"
-
 function parse_input(filepath::String)
   lines = readlines(filepath)
   return nothing
