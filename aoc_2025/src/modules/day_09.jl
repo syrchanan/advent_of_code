@@ -1,7 +1,5 @@
 module day_09
 
-filepath = "aoc_2025/src/data/09_sample.txt"
-
 function parse_input(filepath::String)::Vector{Vector{Int}}
   lines = readlines(filepath)
   return split.(lines, ",") .|> (d -> parse.(Int, d))

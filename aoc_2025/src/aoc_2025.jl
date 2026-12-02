@@ -42,28 +42,13 @@ include.(mods)
 # println("Part 2: ", day_07.part2(joinpath(@__DIR__, "data", "07.txt")))
 
 # # Day 08 ----
-println("Day 08")
-println("Part 1: ", day_08.part1(joinpath(@__DIR__, "data", "08.txt")))
+# println("Day 08")
+# println("Part 1: ", day_08.part1(joinpath(@__DIR__, "data", "08.txt")))
 # println("Part 2: ", day_08.part2(joinpath(@__DIR__, "data", "08.txt")))
 
 # # Day 09 ----
 # println("Day 09")
 # println("Part 1: ", day_09.part1(joinpath(@__DIR__, "data", "09.txt")))
-# println("Part 2: ", day_09.part2(joinpath(@__DIR__, "data", "09.txt"))) - TODO
-
-# # Day 10 ----
-# println("Day 10")
-# println("Part 1: ", day_10.part1(joinpath(@__DIR__, "data", "10.txt")))
-# println("Part 2: ", day_10.part2(joinpath(@__DIR__, "data", "10.txt")))
-
-# # Day 11 ----
-# println("Day 11")
-# println("Part 1: ", day_11.part1(joinpath(@__DIR__, "data", "11.txt")))
-# println("Part 2: ", day_11.part2(joinpath(@__DIR__, "data", "11.txt")))
-
-# # Day 12 ----
-# println("Day 12")
-# println("Part 1: ", day_12.part1(joinpath(@__DIR__, "data", "12.txt")))
-# println("Part 2: ", day_12.part2(joinpath(@__DIR__, "data", "12.txt")))
+# println("Part 2: ", day_09.part2(joinpath(@__DIR__, "data", "09.txt")))
 
 end # module aoc_2025

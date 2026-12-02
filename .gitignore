@@ -1,1 +1,14 @@
 aoc_2025/src/data
+aoc_2026/src/data
+
+# editor / IDE state
+.Rhistory
+.Rproj.user/
+.ipynb_checkpoints/
+.vscode/
+.julia/
+
+# puzzle inputs (AoC asks that these not be shared)
+aoc_2015/*/files/
+aoc_2022/day_*/*.txt
+aoc_2023/data/
