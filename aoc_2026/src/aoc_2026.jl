@@ -7,9 +7,9 @@ mods::Vector{String} = filter(f -> endswith(f, ".jl"), filepaths)
 include.(mods)
 
 # # Day 01 ----
-# println("Day 01")
-# println("Part 1: ", day_01.part1(joinpath(@__DIR__, "data", "01.txt")))
-# println("Part 2: ", day_01.part2(joinpath(@__DIR__, "data", "01.txt")))
+println("Day 01")
+println("Part 1: ", day_01.part1(joinpath(@__DIR__, "data", "01.txt"), 3))
+println("Part 2: ", day_01.part2(joinpath(@__DIR__, "data", "01.txt"), 3))
 
 # # Day 02 ----
 # println("Day 02")
